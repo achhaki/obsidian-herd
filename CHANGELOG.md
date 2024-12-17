@@ -8,3 +8,4 @@
 - 2024-12-11: improve error handling in deploy script
 - 2024-12-11: add whitelist merkle verification
 - 2024-12-17: add opensea metadata fields
+- 2024-12-17: add CI workflow
