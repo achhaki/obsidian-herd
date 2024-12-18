@@ -10,3 +10,4 @@
 - 2024-12-17: add opensea metadata fields
 - 2024-12-17: add CI workflow
 - 2024-12-17: add batch mint support
+- 2024-12-18: improve error handling in deploy script
